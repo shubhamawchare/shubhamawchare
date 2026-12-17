@@ -8,6 +8,17 @@ on:
 permissions:
   contents: write
 
+
+name: Generate Snake Animation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */12 * * *"
+
+permissions:
+  contents: write
+
 jobs:
   generate:
     runs-on: ubuntu-latest
